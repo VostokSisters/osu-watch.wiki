@@ -64,9 +64,9 @@ Yes. Your API key will be stored on your PC in browser cache. If you'll ever wan
 
 - Clear your browser cache in it's settings.  
 - Request another one on osu! site, and then open osu!watch and enter any nickname. Your old API key will be invalid, and you will be asked to enter another one.  
-- Manually delete key by opening browser console (Ctrl+Shift+J in Google Chrome) and typing: localStorage.clear(); , this will clear your local storage for key as you already might thought.   
+- Manually delete key by opening browser console (`Ctrl+Shift+J` in Google Chrome) and typing: `localStorage.clear();` , this will clear your local storage for key as you already might thought.   
 
-You can check your current API key by typing localStorage.getItem('APIkey'); in console. Answer will be your key or null if it's invalid or doesn't exist.  
+You can check your current API key by typing `localStorage.getItem('APIkey');` in console. Answer will be your key or `null` if it's invalid or doesn't exist.  
 
 If you're still aware of something or just wondering how this works, you can check source code of this tool (good luck doing this tho lol). This thing is for sure open source.  
 
