@@ -77,7 +77,7 @@ If something doesn't work or lagging or anything in the same vein, you can try t
 
 Upon sending packets on server, some antiviruses (as well as my NOD 32) could block receiving information. It's pretty rare (could happen if browser window is minimized), sometimes it could block several packets, and then work properly.  
 
-Sometimes, upon logging in, browser can load pretty slowly. Most likely, the problem is on osu! servers side, you should check it's availability through this link. [http://t.co/Lck3xcYbnn]  
+Sometimes, upon logging in, browser can load pretty slowly. Most likely, the problem is on osu! servers side, you should check it's availability through this [link](http://t.co/Lck3xcYbnn).  
 
 ## Technical info    
 
