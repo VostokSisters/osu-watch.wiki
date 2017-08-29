@@ -1,3 +1,3 @@
 Wiki is available in the following languages:
-- [Russian](https://github.com/VostokSisters/osu-watch/wiki/Wiki-(rus))
-- [English](https://github.com/VostokSisters/osu-watch/wiki/Wiki-(eng))
+- [Russian](https://github.com/VostokSisters/osu-watch/wiki/Wiki-rus)
+- [English](https://github.com/VostokSisters/osu-watch/wiki/Wiki-eng)
