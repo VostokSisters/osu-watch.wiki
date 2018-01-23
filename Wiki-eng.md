@@ -101,3 +101,4 @@ For this "quality" translation into English, I ask to thank this person: [vad200
 
 ## List of people who supported me and the project. **Thank you very much!**  
 * Stanislava Malenkova — [2zz](https://osu.ppy.sh/u/8201267)
+* [Tanaka Aiko]https://osu.ppy.sh/u/5187234
